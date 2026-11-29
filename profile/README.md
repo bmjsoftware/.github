@@ -10,8 +10,8 @@
 
 | Project | What it does |
 |---|---|
-| [**YUMRAM**](https://github.com/bigmanjer/YumRam) | Keeps your Windows PC fast: holds RAM above a goal you choose, gives your app or game the CPU, and explains every program in plain words. |
-| [**Mantis Studio**](https://github.com/bigmanjer/Mantis-Studio) | A Python project from BMJ Software. |
+| [**YUMRAM**](https://github.com/bmjsoftware/YumRam) | Keeps your Windows PC fast: holds RAM above a goal you choose, gives your app or game the CPU, and explains every program in plain words. |
+| [**Mantis Studio**](https://github.com/bmjsoftware/Mantis-Studio) | A Python project from BMJ Software. |
 
 ## Contact
 
