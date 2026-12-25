@@ -4,13 +4,13 @@
 
 # BMJ Software
 
-**Fast · Clean · Smart software.** Independent tools built to make your computer run better.
+**Fast · Clean · Smart software.**
 
 ## Our software
 
 | Project | What it does |
 |---|---|
-| [**YUMRAM**](https://github.com/bmjsoftware/YumRam) | Keeps your Windows PC fast: holds RAM above a goal you choose, gives your app or game the CPU, and explains every program in plain words. |
+| [**YUMRAM**](https://github.com/bmjsoftware/YumRam) | Free PC care for Windows. |
 | **MANTIS Studio** | A writing studio for long-form fiction. It's offline while we fix and test it, and comes back when it's ready. |
 
 ## Contact
